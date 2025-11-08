@@ -1,4 +1,4 @@
-# yoshimi #
+# `yoshimi-wasm`
 
 This repo contains a headless **yoshimi** soft synth for web browsers. Forked from upstream [yoshimi](https://github.com/Yoshimi/yoshimi), and ported to Web Assembly. My goal was to produce as minimal changes to the original codebase as possible, and manage the port using #ifdefs and stub header dependencies. KissFFT and mxml bitcode files are linked in from the build folder.
 
